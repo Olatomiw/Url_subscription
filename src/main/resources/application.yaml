@@ -1,5 +1,5 @@
 spring:
   application:
-    name: user-billing
+    name: url_shortener
   profiles:
     active: dev

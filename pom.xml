@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>DevTom</groupId>
-    <artifactId>UserBilling</artifactId>
+    <artifactId>Url_shortener</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>UserBilling</name>
-    <description>UserBilling</description>
+    <name>Url_shortener</name>
+    <description>Url_shortener</description>
     <url/>
     <licenses>
         <license/>
