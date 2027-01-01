@@ -1,0 +1,101 @@
+2026-12-31T08:19:30.284+01:00  INFO 1337 --- [user-billing] [restartedMain] d.userbilling.UserBillingApplication     : Starting UserBillingApplication using Java 21.0.13.1 with PID 1337 (/Users/user/Documents/Java/MyBaseCode/target/classes started by user in /Users/user/Documents/Java/MyBaseCode)
+2026-12-31T08:19:30.286+01:00  INFO 1337 --- [user-billing] [restartedMain] d.userbilling.UserBillingApplication     : The following 1 profile is active: "dev"
+2026-12-31T08:19:30.307+01:00  INFO 1337 --- [user-billing] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-31T08:19:30.307+01:00  INFO 1337 --- [user-billing] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-31T08:19:30.798+01:00  INFO 1337 --- [user-billing] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-31T08:19:30.823+01:00  INFO 1337 --- [user-billing] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 3 JPA repository interfaces.
+2026-12-31T08:19:31.234+01:00  INFO 1337 --- [user-billing] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-31T08:19:31.241+01:00  INFO 1337 --- [user-billing] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-31T08:19:31.241+01:00  INFO 1337 --- [user-billing] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-31T08:19:31.258+01:00  INFO 1337 --- [user-billing] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 951 ms
+2026-12-31T08:19:31.462+01:00  INFO 1337 --- [user-billing] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-31T08:19:31.653+01:00  INFO 1337 --- [user-billing] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@55f411f5
+2026-12-31T08:19:31.654+01:00  INFO 1337 --- [user-billing] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-31T08:19:31.670+01:00  INFO 1337 --- [user-billing] [restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/user_billing (MySQL 8.4)
+2026-12-31T08:19:31.728+01:00  INFO 1337 --- [user-billing] [restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.021s)
+2026-12-31T08:19:31.737+01:00  INFO 1337 --- [user-billing] [restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `user_billing`: 2
+2026-12-31T08:19:31.739+01:00  INFO 1337 --- [user-billing] [restartedMain] o.f.core.internal.command.DbMigrate      : Schema `user_billing` is up to date. No migration necessary.
+2026-12-31T08:19:31.795+01:00  INFO 1337 --- [user-billing] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-31T08:19:31.831+01:00  INFO 1337 --- [user-billing] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-31T08:19:32.075+01:00  INFO 1337 --- [user-billing] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-31T08:19:32.129+01:00  INFO 1337 --- [user-billing] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/user_billing]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.13
+	Default catalog/schema: user_billing/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-31T08:19:32.729+01:00  INFO 1337 --- [user-billing] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-31T08:19:32.771+01:00  INFO 1337 --- [user-billing] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-31T08:19:32.828+01:00  INFO 1337 --- [user-billing] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-31T08:19:33.017+01:00  INFO 1337 --- [user-billing] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsServiceImpl
+2026-12-31T08:19:33.688+01:00  INFO 1337 --- [user-billing] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-31T08:19:33.735+01:00  INFO 1337 --- [user-billing] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-31T08:19:33.741+01:00  INFO 1337 --- [user-billing] [restartedMain] d.userbilling.UserBillingApplication     : Started UserBillingApplication in 3.667 seconds (process running for 4.077)
+2026-12-31T08:19:33.998+01:00  WARN 1337 --- [user-billing] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-31T08:19:33.998+01:00  WARN 1337 --- [user-billing] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-31T08:19:34.869+01:00  INFO 1337 --- [user-billing] [RMI TCP Connection(4)-192.168.0.106] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-31T08:19:34.869+01:00  INFO 1337 --- [user-billing] [RMI TCP Connection(4)-192.168.0.106] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-31T08:19:34.871+01:00  INFO 1337 --- [user-billing] [RMI TCP Connection(4)-192.168.0.106] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-31T08:25:15.788+01:00  INFO 1337 --- [user-billing] [http-nio-8080-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 215 ms
+2026-12-31T08:34:31.691+01:00  WARN 1337 --- [user-billing] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s836ms), soft-evicting connections from pool.
+2026-12-31T08:35:52.306+01:00  INFO 1337 --- [user-billing] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-31T08:35:52.308+01:00  INFO 1337 --- [user-billing] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-31T08:35:52.314+01:00  INFO 1337 --- [user-billing] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-31T08:35:52.317+01:00  INFO 1337 --- [user-billing] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-31T08:35:52.318+01:00  INFO 1337 --- [user-billing] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-31T21:18:34.072+01:00  INFO 2108 --- [user-billing] [restartedMain] d.userbilling.UserBillingApplication     : Starting UserBillingApplication using Java 21.0.13.1 with PID 2108 (/Users/user/Documents/Java/MyBaseCode/target/classes started by user in /Users/user/Documents/Java/MyBaseCode)
+2026-12-31T21:18:34.073+01:00  INFO 2108 --- [user-billing] [restartedMain] d.userbilling.UserBillingApplication     : The following 1 profile is active: "dev"
+2026-12-31T21:18:34.093+01:00  INFO 2108 --- [user-billing] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-31T21:18:34.093+01:00  INFO 2108 --- [user-billing] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-31T21:18:34.663+01:00  INFO 2108 --- [user-billing] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-31T21:18:34.695+01:00  INFO 2108 --- [user-billing] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 26 ms. Found 3 JPA repository interfaces.
+2026-12-31T21:18:35.102+01:00  INFO 2108 --- [user-billing] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-31T21:18:35.110+01:00  INFO 2108 --- [user-billing] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-31T21:18:35.110+01:00  INFO 2108 --- [user-billing] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-31T21:18:35.129+01:00  INFO 2108 --- [user-billing] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1035 ms
+2026-12-31T21:18:35.386+01:00  INFO 2108 --- [user-billing] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-31T21:18:35.580+01:00  INFO 2108 --- [user-billing] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7f712429
+2026-12-31T21:18:35.580+01:00  INFO 2108 --- [user-billing] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-31T21:18:35.597+01:00  INFO 2108 --- [user-billing] [restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/user_billing (MySQL 8.4)
+2026-12-31T21:18:35.658+01:00  INFO 2108 --- [user-billing] [restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.023s)
+2026-12-31T21:18:35.667+01:00  INFO 2108 --- [user-billing] [restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `user_billing`: 2
+2026-12-31T21:18:35.669+01:00  INFO 2108 --- [user-billing] [restartedMain] o.f.core.internal.command.DbMigrate      : Schema `user_billing` is up to date. No migration necessary.
+2026-12-31T21:18:35.729+01:00  INFO 2108 --- [user-billing] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-31T21:18:35.766+01:00  INFO 2108 --- [user-billing] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-31T21:18:36.032+01:00  INFO 2108 --- [user-billing] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-31T21:18:36.087+01:00  INFO 2108 --- [user-billing] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/user_billing]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.13
+	Default catalog/schema: user_billing/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-31T21:18:36.818+01:00  INFO 2108 --- [user-billing] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-31T21:18:36.867+01:00  INFO 2108 --- [user-billing] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-31T21:18:36.948+01:00  INFO 2108 --- [user-billing] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-31T21:18:37.267+01:00  INFO 2108 --- [user-billing] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsServiceImpl
+2026-12-31T21:18:38.243+01:00  INFO 2108 --- [user-billing] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-31T21:18:38.330+01:00  INFO 2108 --- [user-billing] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-31T21:18:38.347+01:00  INFO 2108 --- [user-billing] [restartedMain] d.userbilling.UserBillingApplication     : Started UserBillingApplication in 4.488 seconds (process running for 5.019)
+2026-12-31T21:18:38.773+01:00  WARN 2108 --- [user-billing] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-31T21:18:38.774+01:00  WARN 2108 --- [user-billing] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-31T21:18:39.358+01:00  INFO 2108 --- [user-billing] [RMI TCP Connection(1)-192.168.0.106] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-31T21:18:39.358+01:00  INFO 2108 --- [user-billing] [RMI TCP Connection(1)-192.168.0.106] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-31T21:18:39.360+01:00  INFO 2108 --- [user-billing] [RMI TCP Connection(1)-192.168.0.106] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-31T21:18:49.579+01:00  INFO 2108 --- [user-billing] [http-nio-8080-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 432 ms
+2026-12-31T21:25:10.335+01:00  INFO 2108 --- [user-billing] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-31T21:25:10.337+01:00  INFO 2108 --- [user-billing] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-31T21:25:10.341+01:00  INFO 2108 --- [user-billing] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-31T21:25:10.344+01:00  INFO 2108 --- [user-billing] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-31T21:25:10.345+01:00  INFO 2108 --- [user-billing] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
