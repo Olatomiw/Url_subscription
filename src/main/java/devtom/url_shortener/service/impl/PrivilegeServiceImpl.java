@@ -1,5 +1,6 @@
 package devtom.url_shortener.service.impl;
 
+import devtom.url_shortener.config.security.AuthUtils;
 import devtom.url_shortener.exception.CustomException;
 import devtom.url_shortener.model.enums.AppStatus;
 import devtom.url_shortener.model.request.PrivilegeCreateRequest;
@@ -9,7 +10,9 @@ import devtom.url_shortener.model.response.PrivilegeResponse;
 import devtom.url_shortener.model.utils.ModelMapperUtils;
 import devtom.url_shortener.model.utils.VUtils;
 import devtom.url_shortener.persistence.entity.Privilege;
+import devtom.url_shortener.persistence.entity.User;
 import devtom.url_shortener.persistence.repository.PrivilegeRepository;
+import devtom.url_shortener.persistence.repository.UserRepository;
 import devtom.url_shortener.service.PrivilegeService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
@@ -29,9 +32,12 @@ import java.util.Set;
 @RequiredArgsConstructor
 public class PrivilegeServiceImpl implements PrivilegeService {
 
+
+
     private static final String ACTIVE_STATUS = AppStatus.ACTIVE.getAppStatus();
 
     private final PrivilegeRepository privilegeRepository;
+    private final UserRepository userRepository;
 
     @Override
     @Transactional
@@ -104,10 +110,10 @@ public class PrivilegeServiceImpl implements PrivilegeService {
     @Transactional(readOnly = true)
     public PaginatedResponse<PrivilegeResponse> findAllPrivilegesByStatus(List<String> statuses,
                                                                          int start,
-                                                                         int limit) {
-        Set<String> validatedStatuses = validateStatuses(statuses);
+                                                                          int limit) {
+        VUtils.validateAppStatuses(statuses);
         Pageable pageable = getPageable(start, limit);
-        Page<Privilege> privileges = privilegeRepository.findByStatusIn(validatedStatuses, pageable);
+        Page<Privilege> privileges = privilegeRepository.findByStatusIn(statuses, pageable);
         return ModelMapperUtils.mapPage(privileges, PrivilegeResponse.class);
     }
 
@@ -127,26 +133,41 @@ public class PrivilegeServiceImpl implements PrivilegeService {
     }
 
     private Pageable getPageable(int start, int limit) {
-        if (start < 1) {
-            throw new CustomException("Start must be at least 1", HttpStatus.BAD_REQUEST);
-        }
-
-        if (limit < 1) {
-            throw new CustomException("Limit must be at least 1", HttpStatus.BAD_REQUEST);
-        }
 
         return PageRequest.of(start - 1, limit, Sort.by(Sort.Order.desc("id")));
     }
 
-    private Set<String> validateStatuses(List<String> statuses) {
-        if (Objects.isNull(statuses) || statuses.isEmpty()) {
-            throw new CustomException("Status list cannot be empty", HttpStatus.BAD_REQUEST);
+    private User getUser(){
+        Long authUserId = AuthUtils.getAuthUserId();
+        User user = userRepository.findById(authUserId)
+                .orElseThrow(() -> new CustomException("User not found", HttpStatus.BAD_REQUEST));
+
+        if (!AppStatus.ACTIVE.getAppStatus().equals(user.getStatus())) {
+            throw new CustomException("app.exception.user.invalid",
+                    HttpStatus.BAD_REQUEST
+            );
         }
 
-        Set<String> validatedStatuses = new HashSet<>();
-        statuses.forEach(status -> validatedStatuses.add(
-                VUtils.validateEnum(status, AppStatus.class).name()
-        ));
-        return validatedStatuses;
+        return user;
+    }
+
+    private User getAdminUser(){
+        User user = getUser();
+
+        if(!user.isAdmin()){
+            throw new CustomException(
+                    "app.exception.user.invalid", HttpStatus.BAD_REQUEST);
+        }
+        return user;
+    }
+
+    private User getNonAdminUser(){
+        User user = getUser();
+
+        if(user.isAdmin()){
+            throw new CustomException(
+                    "app.exception.user.invalid", HttpStatus.BAD_REQUEST);
+        }
+        return user;
     }
 }

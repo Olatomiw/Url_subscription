@@ -312,3 +312,296 @@ Caused by: org.hibernate.MappingException: Column 'status' is duplicated in mapp
 2027-01-02T12:40:17.566+01:00  INFO 4507 --- [url_shortener] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
 2027-01-02T12:40:17.574+01:00  INFO 4507 --- [url_shortener] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
 2027-01-02T12:40:17.579+01:00  INFO 4507 --- [url_shortener] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2027-01-02T14:48:39.456+01:00  INFO 7502 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Starting UrlShortenerApplication using Java 21.0.13.1 with PID 7502 (/Users/user/Documents/Java/Url_subscription/target/classes started by user in /Users/user/Documents/Java/Url_subscription)
+2027-01-02T14:48:39.458+01:00  INFO 7502 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : The following 1 profile is active: "dev"
+2027-01-02T14:48:39.478+01:00  INFO 7502 --- [url_shortener] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2027-01-02T14:48:39.478+01:00  INFO 7502 --- [url_shortener] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2027-01-02T14:48:39.974+01:00  INFO 7502 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2027-01-02T14:48:40.006+01:00  INFO 7502 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 27 ms. Found 8 JPA repository interfaces.
+2027-01-02T14:48:40.408+01:00  INFO 7502 --- [url_shortener] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2027-01-02T14:48:40.416+01:00  INFO 7502 --- [url_shortener] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2027-01-02T14:48:40.416+01:00  INFO 7502 --- [url_shortener] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2027-01-02T14:48:40.433+01:00  INFO 7502 --- [url_shortener] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 954 ms
+2027-01-02T14:48:40.586+01:00  INFO 7502 --- [url_shortener] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2027-01-02T14:48:40.620+01:00  INFO 7502 --- [url_shortener] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2027-01-02T14:48:40.845+01:00  INFO 7502 --- [url_shortener] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2027-01-02T14:48:40.864+01:00  INFO 7502 --- [url_shortener] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2027-01-02T14:48:41.040+01:00  INFO 7502 --- [url_shortener] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@303ddff8
+2027-01-02T14:48:41.041+01:00  INFO 7502 --- [url_shortener] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2027-01-02T14:48:41.097+01:00  INFO 7502 --- [url_shortener] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/url_shortener]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.13
+	Default catalog/schema: url_shortener/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2027-01-02T14:48:41.793+01:00  INFO 7502 --- [url_shortener] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2027-01-02T14:48:41.893+01:00  INFO 7502 --- [url_shortener] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2027-01-02T14:48:41.955+01:00  INFO 7502 --- [url_shortener] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2027-01-02T14:48:42.182+01:00  INFO 7502 --- [url_shortener] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsServiceImpl
+2027-01-02T14:48:42.926+01:00  INFO 7502 --- [url_shortener] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2027-01-02T14:48:42.972+01:00  INFO 7502 --- [url_shortener] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2027-01-02T14:48:42.978+01:00  INFO 7502 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Started UrlShortenerApplication in 3.705 seconds (process running for 5.172)
+2027-01-02T14:48:43.271+01:00  WARN 7502 --- [url_shortener] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2027-01-02T14:48:43.271+01:00  WARN 7502 --- [url_shortener] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2027-01-02T14:48:43.857+01:00  INFO 7502 --- [url_shortener] [RMI TCP Connection(3)-192.168.0.106] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2027-01-02T14:48:43.858+01:00  INFO 7502 --- [url_shortener] [RMI TCP Connection(3)-192.168.0.106] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2027-01-02T14:48:43.860+01:00  INFO 7502 --- [url_shortener] [RMI TCP Connection(3)-192.168.0.106] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2027-01-02T14:49:26.949+01:00  INFO 7502 --- [url_shortener] [http-nio-8080-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 218 ms
+2027-01-02T14:49:45.130+01:00  INFO 7502 --- [url_shortener] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2027-01-02T14:49:45.132+01:00  INFO 7502 --- [url_shortener] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2027-01-02T14:49:45.138+01:00  INFO 7502 --- [url_shortener] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2027-01-02T14:49:45.140+01:00  INFO 7502 --- [url_shortener] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2027-01-02T14:49:45.143+01:00  INFO 7502 --- [url_shortener] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2027-01-02T15:18:39.243+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Starting UrlShortenerApplication using Java 21.0.13.1 with PID 8172 (/Users/user/Documents/Java/Url_subscription/target/classes started by user in /Users/user/Documents/Java/Url_subscription)
+2027-01-02T15:18:39.245+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : The following 1 profile is active: "dev"
+2027-01-02T15:18:39.278+01:00  INFO 8172 --- [url_shortener] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2027-01-02T15:18:39.278+01:00  INFO 8172 --- [url_shortener] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2027-01-02T15:18:39.961+01:00  INFO 8172 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2027-01-02T15:18:40.000+01:00  INFO 8172 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 34 ms. Found 8 JPA repository interfaces.
+2027-01-02T15:18:40.474+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2027-01-02T15:18:40.483+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2027-01-02T15:18:40.483+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2027-01-02T15:18:40.504+01:00  INFO 8172 --- [url_shortener] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1225 ms
+2027-01-02T15:18:40.696+01:00  INFO 8172 --- [url_shortener] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2027-01-02T15:18:40.738+01:00  INFO 8172 --- [url_shortener] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2027-01-02T15:18:40.995+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2027-01-02T15:18:41.013+01:00  INFO 8172 --- [url_shortener] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2027-01-02T15:18:41.169+01:00  INFO 8172 --- [url_shortener] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@64134c56
+2027-01-02T15:18:41.169+01:00  INFO 8172 --- [url_shortener] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2027-01-02T15:18:41.216+01:00  INFO 8172 --- [url_shortener] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/url_shortener]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.13
+	Default catalog/schema: url_shortener/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2027-01-02T15:18:41.926+01:00  INFO 8172 --- [url_shortener] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2027-01-02T15:18:42.279+01:00  INFO 8172 --- [url_shortener] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2027-01-02T15:18:42.369+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2027-01-02T15:18:42.618+01:00  INFO 8172 --- [url_shortener] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsServiceImpl
+2027-01-02T15:18:43.459+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2027-01-02T15:18:43.510+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2027-01-02T15:18:43.517+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Started UrlShortenerApplication in 4.542 seconds (process running for 5.208)
+2027-01-02T15:18:44.453+01:00  WARN 8172 --- [url_shortener] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2027-01-02T15:18:44.453+01:00  WARN 8172 --- [url_shortener] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2027-01-02T15:18:44.949+01:00  INFO 8172 --- [url_shortener] [RMI TCP Connection(2)-192.168.0.106] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2027-01-02T15:18:44.949+01:00  INFO 8172 --- [url_shortener] [RMI TCP Connection(2)-192.168.0.106] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2027-01-02T15:18:44.950+01:00  INFO 8172 --- [url_shortener] [RMI TCP Connection(2)-192.168.0.106] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2027-01-02T15:25:50.619+01:00  WARN 8172 --- [url_shortener] [http-nio-8080-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot construct instance of `devtom.url_shortener.model.request.PlanCreateRequest` (although at least one Creator exists): no String-argument constructor/factory method to deserialize from String value ('code')]
+2027-01-02T15:35:02.425+01:00  WARN 8172 --- [url_shortener] [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [devtom.url_shortener.exception.CustomException: Plan price already exists for this plan, billing interval and currency]
+2027-01-02T15:38:48.618+01:00  INFO 8172 --- [url_shortener] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 96 class path changes (0 additions, 96 deletions, 0 modifications)
+2027-01-02T15:38:48.634+01:00  INFO 8172 --- [url_shortener] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2027-01-02T15:38:48.638+01:00  INFO 8172 --- [url_shortener] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2027-01-02T15:38:48.649+01:00  INFO 8172 --- [url_shortener] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2027-01-02T15:38:48.655+01:00  INFO 8172 --- [url_shortener] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2027-01-02T15:38:48.663+01:00  INFO 8172 --- [url_shortener] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2027-01-02T15:38:48.789+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Starting UrlShortenerApplication using Java 21.0.13.1 with PID 8172 (/Users/user/Documents/Java/Url_subscription/target/classes started by user in /Users/user/Documents/Java/Url_subscription)
+2027-01-02T15:38:48.789+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : The following 1 profile is active: "dev"
+2027-01-02T15:38:48.981+01:00  INFO 8172 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2027-01-02T15:38:48.988+01:00  WARN 8172 --- [url_shortener] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: java.lang.NoClassDefFoundError: devtom/url_shortener/persistence/entity/BaseEntity
+2027-01-02T15:38:48.991+01:00  INFO 8172 --- [url_shortener] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2027-01-02T15:38:48.999+01:00 ERROR 8172 --- [url_shortener] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.NoClassDefFoundError: devtom/url_shortener/persistence/entity/BaseEntity
+	at java.base/java.lang.ClassLoader.defineClass1(Native Method) ~[na:na]
+	at java.base/java.lang.ClassLoader.defineClass(ClassLoader.java:1027) ~[na:na]
+	at java.base/java.security.SecureClassLoader.defineClass(SecureClassLoader.java:150) ~[na:na]
+	at java.base/java.net.URLClassLoader.defineClass(URLClassLoader.java:524) ~[na:na]
+	at java.base/java.net.URLClassLoader$1.run(URLClassLoader.java:427) ~[na:na]
+	at java.base/java.net.URLClassLoader$1.run(URLClassLoader.java:421) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714) ~[na:na]
+	at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:420) ~[na:na]
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.findClass(RestartClassLoader.java:126) ~[spring-boot-devtools-4.2.0.jar:4.2.0]
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:108) ~[spring-boot-devtools-4.2.0.jar:4.2.0]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[na:na]
+	at java.base/java.lang.Class.forName0(Native Method) ~[na:na]
+	at java.base/java.lang.Class.forName(Class.java:536) ~[na:na]
+	at java.base/java.lang.Class.forName(Class.java:515) ~[na:na]
+	at java.base/sun.reflect.generics.factory.CoreReflectionFactory.makeNamedType(CoreReflectionFactory.java:114) ~[na:na]
+	at java.base/sun.reflect.generics.visitor.Reifier.visitClassTypeSignature(Reifier.java:125) ~[na:na]
+	at java.base/sun.reflect.generics.tree.ClassTypeSignature.accept(ClassTypeSignature.java:49) ~[na:na]
+	at java.base/sun.reflect.generics.visitor.Reifier.reifyTypeArguments(Reifier.java:68) ~[na:na]
+	at java.base/sun.reflect.generics.visitor.Reifier.visitClassTypeSignature(Reifier.java:138) ~[na:na]
+	at java.base/sun.reflect.generics.tree.ClassTypeSignature.accept(ClassTypeSignature.java:49) ~[na:na]
+	at java.base/sun.reflect.generics.repository.ClassRepository.computeSuperInterfaces(ClassRepository.java:117) ~[na:na]
+	at java.base/sun.reflect.generics.repository.ClassRepository.getSuperInterfaces(ClassRepository.java:95) ~[na:na]
+	at java.base/java.lang.Class.getGenericInterfaces(Class.java:1298) ~[na:na]
+	at org.springframework.core.ResolvableType.getInterfaces(ResolvableType.java:545) ~[spring-core-7.1.0.jar:7.1.0]
+	at org.springframework.core.ResolvableType.as(ResolvableType.java:493) ~[spring-core-7.1.0.jar:7.1.0]
+	at org.springframework.data.core.TypeDiscoverer.getSuperTypeInformation(TypeDiscoverer.java:266) ~[spring-data-commons-4.2.0.jar:4.2.0]
+	at org.springframework.data.core.TypeInformation.getRequiredSuperTypeInformation(TypeInformation.java:329) ~[spring-data-commons-4.2.0.jar:4.2.0]
+	at org.springframework.data.repository.core.support.DefaultRepositoryMetadata.<init>(DefaultRepositoryMetadata.java:55) ~[spring-data-commons-4.2.0.jar:4.2.0]
+	at org.springframework.data.repository.core.support.AbstractRepositoryMetadata.getMetadata(AbstractRepositoryMetadata.java:79) ~[spring-data-commons-4.2.0.jar:4.2.0]
+	at org.springframework.data.repository.config.RepositoryConfigurationExtensionSupport.getRepositoryConfigurations(RepositoryConfigurationExtensionSupport.java:93) ~[spring-data-commons-4.2.0.jar:4.2.0]
+	at org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:170) ~[spring-data-commons-4.2.0.jar:4.2.0]
+	at org.springframework.boot.autoconfigure.data.AbstractRepositoryConfigurationSourceSupport.registerBeanDefinitions(AbstractRepositoryConfigurationSourceSupport.java:55) ~[spring-boot-autoconfigure-4.2.0.jar:4.2.0]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.lambda$loadBeanDefinitionsFromImportBeanDefinitionRegistrars$0(ConfigurationClassBeanDefinitionReader.java:427) ~[spring-context-7.1.0.jar:7.1.0]
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:986) ~[na:na]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitionsFromImportBeanDefinitionRegistrars(ConfigurationClassBeanDefinitionReader.java:426) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitionsForConfigurationClass(ConfigurationClassBeanDefinitionReader.java:152) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitions(ConfigurationClassBeanDefinitionReader.java:124) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:464) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:316) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:796) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:604) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:131) ~[spring-boot-web-server-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:742) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:431) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-4.2.0.jar:4.2.0]
+	at devtom.url_shortener.UrlShortenerApplication.main(UrlShortenerApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:40) ~[spring-boot-devtools-4.2.0.jar:4.2.0]
+Caused by: java.lang.ClassNotFoundException: devtom.url_shortener.persistence.entity.BaseEntity
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641) ~[na:na]
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188) ~[na:na]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[na:na]
+	at java.base/java.lang.Class.forName0(Native Method) ~[na:na]
+	at java.base/java.lang.Class.forName(Class.java:536) ~[na:na]
+	at java.base/java.lang.Class.forName(Class.java:515) ~[na:na]
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:111) ~[spring-boot-devtools-4.2.0.jar:4.2.0]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[na:na]
+	... 53 common frames omitted
+
+2027-01-02T15:38:50.475+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Starting UrlShortenerApplication using Java 21.0.13.1 with PID 8172 (/Users/user/Documents/Java/Url_subscription/target/classes started by user in /Users/user/Documents/Java/Url_subscription)
+2027-01-02T15:38:50.475+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : The following 1 profile is active: "dev"
+2027-01-02T15:38:50.628+01:00  INFO 8172 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2027-01-02T15:38:50.642+01:00  INFO 8172 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 8 JPA repository interfaces.
+2027-01-02T15:38:50.768+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2027-01-02T15:38:50.769+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2027-01-02T15:38:50.769+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2027-01-02T15:38:50.777+01:00  INFO 8172 --- [url_shortener] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 300 ms
+2027-01-02T15:38:50.857+01:00  INFO 8172 --- [url_shortener] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2027-01-02T15:38:50.873+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2027-01-02T15:38:50.873+01:00  INFO 8172 --- [url_shortener] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2027-01-02T15:38:50.890+01:00  INFO 8172 --- [url_shortener] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@efdf4ae
+2027-01-02T15:38:50.890+01:00  INFO 8172 --- [url_shortener] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2027-01-02T15:38:50.891+01:00  INFO 8172 --- [url_shortener] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/url_shortener]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.13
+	Default catalog/schema: url_shortener/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2027-01-02T15:38:51.020+01:00  INFO 8172 --- [url_shortener] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2027-01-02T15:38:51.054+01:00  INFO 8172 --- [url_shortener] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2027-01-02T15:38:51.191+01:00  INFO 8172 --- [url_shortener] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsServiceImpl
+2027-01-02T15:38:51.666+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2027-01-02T15:38:51.688+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2027-01-02T15:38:51.690+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Started UrlShortenerApplication in 1.249 seconds (process running for 1213.422)
+2027-01-02T15:38:51.727+01:00  WARN 8172 --- [url_shortener] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2027-01-02T15:38:51.728+01:00  WARN 8172 --- [url_shortener] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2027-01-02T15:38:51.728+01:00  INFO 8172 --- [url_shortener] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2027-01-02T15:41:51.047+01:00  INFO 8172 --- [url_shortener] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 10 class path changes (0 additions, 0 deletions, 10 modifications)
+2027-01-02T15:41:51.054+01:00  INFO 8172 --- [url_shortener] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2027-01-02T15:41:51.057+01:00  INFO 8172 --- [url_shortener] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2027-01-02T15:41:51.063+01:00  INFO 8172 --- [url_shortener] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2027-01-02T15:41:51.065+01:00  INFO 8172 --- [url_shortener] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2027-01-02T15:41:51.067+01:00  INFO 8172 --- [url_shortener] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2027-01-02T15:41:51.134+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Starting UrlShortenerApplication using Java 21.0.13.1 with PID 8172 (/Users/user/Documents/Java/Url_subscription/target/classes started by user in /Users/user/Documents/Java/Url_subscription)
+2027-01-02T15:41:51.134+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : The following 1 profile is active: "dev"
+2027-01-02T15:41:51.254+01:00  INFO 8172 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2027-01-02T15:41:51.266+01:00  INFO 8172 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 8 JPA repository interfaces.
+2027-01-02T15:41:51.384+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2027-01-02T15:41:51.385+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2027-01-02T15:41:51.386+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2027-01-02T15:41:51.392+01:00  INFO 8172 --- [url_shortener] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 257 ms
+2027-01-02T15:41:51.469+01:00  INFO 8172 --- [url_shortener] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2027-01-02T15:41:51.483+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2027-01-02T15:41:51.483+01:00  INFO 8172 --- [url_shortener] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2027-01-02T15:41:51.492+01:00  INFO 8172 --- [url_shortener] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@bbc98e4
+2027-01-02T15:41:51.493+01:00  INFO 8172 --- [url_shortener] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2027-01-02T15:41:51.493+01:00  INFO 8172 --- [url_shortener] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/url_shortener]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.13
+	Default catalog/schema: url_shortener/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2027-01-02T15:41:51.586+01:00  INFO 8172 --- [url_shortener] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2027-01-02T15:41:51.614+01:00  INFO 8172 --- [url_shortener] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2027-01-02T15:41:51.755+01:00  INFO 8172 --- [url_shortener] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsServiceImpl
+2027-01-02T15:41:52.199+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2027-01-02T15:41:52.219+01:00  INFO 8172 --- [url_shortener] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2027-01-02T15:41:52.221+01:00  INFO 8172 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Started UrlShortenerApplication in 1.1 seconds (process running for 1393.956)
+2027-01-02T15:41:52.253+01:00  WARN 8172 --- [url_shortener] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2027-01-02T15:41:52.253+01:00  WARN 8172 --- [url_shortener] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2027-01-02T15:41:52.254+01:00  INFO 8172 --- [url_shortener] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2027-01-02T15:47:33.544+01:00  INFO 8172 --- [url_shortener] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2027-01-02T15:47:33.546+01:00  INFO 8172 --- [url_shortener] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2027-01-02T15:47:33.549+01:00  INFO 8172 --- [url_shortener] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2027-01-02T15:47:33.551+01:00  INFO 8172 --- [url_shortener] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2027-01-02T15:47:33.553+01:00  INFO 8172 --- [url_shortener] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2027-01-02T15:47:34.863+01:00  INFO 8877 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Starting UrlShortenerApplication using Java 21.0.13.1 with PID 8877 (/Users/user/Documents/Java/Url_subscription/target/classes started by user in /Users/user/Documents/Java/Url_subscription)
+2027-01-02T15:47:34.864+01:00  INFO 8877 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : The following 1 profile is active: "dev"
+2027-01-02T15:47:34.882+01:00  INFO 8877 --- [url_shortener] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2027-01-02T15:47:34.883+01:00  INFO 8877 --- [url_shortener] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2027-01-02T15:47:35.348+01:00  INFO 8877 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2027-01-02T15:47:35.382+01:00  INFO 8877 --- [url_shortener] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 29 ms. Found 8 JPA repository interfaces.
+2027-01-02T15:47:35.763+01:00  INFO 8877 --- [url_shortener] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2027-01-02T15:47:35.770+01:00  INFO 8877 --- [url_shortener] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2027-01-02T15:47:35.770+01:00  INFO 8877 --- [url_shortener] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2027-01-02T15:47:35.788+01:00  INFO 8877 --- [url_shortener] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 905 ms
+2027-01-02T15:47:35.948+01:00  INFO 8877 --- [url_shortener] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2027-01-02T15:47:35.982+01:00  INFO 8877 --- [url_shortener] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2027-01-02T15:47:36.191+01:00  INFO 8877 --- [url_shortener] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2027-01-02T15:47:36.208+01:00  INFO 8877 --- [url_shortener] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2027-01-02T15:47:36.364+01:00  INFO 8877 --- [url_shortener] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6282e537
+2027-01-02T15:47:36.365+01:00  INFO 8877 --- [url_shortener] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2027-01-02T15:47:36.411+01:00  INFO 8877 --- [url_shortener] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/url_shortener]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.13
+	Default catalog/schema: url_shortener/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2027-01-02T15:47:37.110+01:00  INFO 8877 --- [url_shortener] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2027-01-02T15:47:37.168+01:00  INFO 8877 --- [url_shortener] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2027-01-02T15:47:37.229+01:00  INFO 8877 --- [url_shortener] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2027-01-02T15:47:37.452+01:00  INFO 8877 --- [url_shortener] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsServiceImpl
+2027-01-02T15:47:38.201+01:00  INFO 8877 --- [url_shortener] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2027-01-02T15:47:38.249+01:00  INFO 8877 --- [url_shortener] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2027-01-02T15:47:38.256+01:00  INFO 8877 --- [url_shortener] [restartedMain] d.url_shortener.UrlShortenerApplication  : Started UrlShortenerApplication in 3.706 seconds (process running for 4.065)
+2027-01-02T15:47:38.552+01:00  WARN 8877 --- [url_shortener] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2027-01-02T15:47:38.552+01:00  WARN 8877 --- [url_shortener] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2027-01-02T15:47:38.854+01:00  INFO 8877 --- [url_shortener] [RMI TCP Connection(1)-192.168.0.106] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2027-01-02T15:47:38.854+01:00  INFO 8877 --- [url_shortener] [RMI TCP Connection(1)-192.168.0.106] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2027-01-02T15:47:38.855+01:00  INFO 8877 --- [url_shortener] [RMI TCP Connection(1)-192.168.0.106] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2027-01-02T15:48:02.970+01:00  INFO 8877 --- [url_shortener] [http-nio-8080-exec-9] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 265 ms
+2027-01-02T15:51:14.288+01:00  INFO 8877 --- [url_shortener] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2027-01-02T15:51:14.290+01:00  INFO 8877 --- [url_shortener] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2027-01-02T15:51:14.297+01:00  INFO 8877 --- [url_shortener] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2027-01-02T15:51:14.299+01:00  INFO 8877 --- [url_shortener] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2027-01-02T15:51:14.301+01:00  INFO 8877 --- [url_shortener] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

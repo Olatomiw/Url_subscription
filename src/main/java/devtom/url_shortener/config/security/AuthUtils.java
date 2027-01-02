@@ -17,7 +17,7 @@ public class AuthUtils {
 
     private final UserRepository userRepository;
 
-    public Long getAuthUserId() {
+    public static Long getAuthUserId() {
         return getCurrentUserDetails().getId();
     }
 
@@ -25,12 +25,7 @@ public class AuthUtils {
         return getCurrentUserDetails().getUsername();
     }
 
-    public User getAuthUser() {
-        return userRepository.findById(getAuthUserId())
-                .orElseThrow(() -> new CustomException("User not found", HttpStatus.NOT_FOUND));
-    }
-
-    private CustomUserDetails getCurrentUserDetails() {
+    private static  CustomUserDetails getCurrentUserDetails() {
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
 
         if (Objects.isNull(authentication) || !authentication.isAuthenticated()) {

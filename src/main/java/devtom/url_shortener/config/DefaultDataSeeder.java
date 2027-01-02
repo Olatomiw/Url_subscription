@@ -47,6 +47,7 @@ public class DefaultDataSeeder implements CommandLineRunner {
                 DEFAULT_ADMIN_PASSWORD,
                 DEFAULT_ADMIN_FIRST_NAME,
                 DEFAULT_ADMIN_LAST_NAME,
+                true,
                 Set.of(adminRole)
         );
 
@@ -56,6 +57,7 @@ public class DefaultDataSeeder implements CommandLineRunner {
                 DEFAULT_USER_PASSWORD,
                 DEFAULT_USER_FIRST_NAME,
                 DEFAULT_USER_LAST_NAME,
+                false,
                 Set.of(userRole)
         );
     }
@@ -66,6 +68,7 @@ public class DefaultDataSeeder implements CommandLineRunner {
                                       String rawPassword,
                                       String firstName,
                                       String lastName,
+                                      boolean admin,
                                       Set<Role> roles) {
         return userRepository.findByUsername(username)
                 .orElseGet(() -> {
@@ -76,6 +79,7 @@ public class DefaultDataSeeder implements CommandLineRunner {
                             firstName,
                             lastName,
                             true,
+                            admin,
                             new HashSet<>(roles)
                     );
                     user.setStatus(AppStatus.ACTIVE.getAppStatus());

@@ -45,6 +45,9 @@ public class User extends BaseEntity {
     @Builder.Default
     private boolean enabled = true;
 
+    @Column(name = "admin", nullable = false)
+    private boolean admin;
+
     @ManyToMany(fetch = FetchType.LAZY)
     @JoinTable(
             name = "user_roles",

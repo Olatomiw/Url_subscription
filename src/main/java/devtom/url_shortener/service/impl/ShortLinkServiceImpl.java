@@ -2,12 +2,14 @@ package devtom.url_shortener.service.impl;
 
 import devtom.url_shortener.config.security.AuthUtils;
 import devtom.url_shortener.exception.CustomException;
+import devtom.url_shortener.model.enums.AppStatus;
 import devtom.url_shortener.model.request.ShortLinkCreateRequest;
 import devtom.url_shortener.model.response.ShortLinkResponse;
 import devtom.url_shortener.model.utils.ModelMapperUtils;
 import devtom.url_shortener.persistence.entity.ShortLink;
 import devtom.url_shortener.persistence.entity.User;
 import devtom.url_shortener.persistence.repository.ShortLinkRepository;
+import devtom.url_shortener.persistence.repository.UserRepository;
 import devtom.url_shortener.service.ShortLinkService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
@@ -29,13 +31,14 @@ public class ShortLinkServiceImpl implements ShortLinkService {
     private static final SecureRandom SECURE_RANDOM = new SecureRandom();
 
     private final ShortLinkRepository shortLinkRepository;
-    private final AuthUtils authUtils;
+    private final UserRepository userRepository;
+
 
     @Override
     @Transactional
     public ShortLinkResponse addShortLink(ShortLinkCreateRequest request) {
         String originalUrl = normalizeAndValidateOriginalUrl(request.getOriginalUrl());
-        User owner = authUtils.getAuthUser();
+        User owner = getUser();
 
         ShortLink shortLink = ShortLink.builder()
                 .originalUrl(originalUrl)
@@ -98,5 +101,39 @@ public class ShortLinkServiceImpl implements ShortLinkService {
                 "Original URL must be a valid HTTP or HTTPS URL",
                 HttpStatus.BAD_REQUEST
         );
+    }
+
+    private User getUser(){
+        Long authUserId = AuthUtils.getAuthUserId();
+        User user = userRepository.findById(authUserId)
+                .orElseThrow(() -> new CustomException("User not found", HttpStatus.BAD_REQUEST));
+
+        if (!AppStatus.ACTIVE.getAppStatus().equals(user.getStatus())) {
+            throw new CustomException("app.exception.user.invalid",
+                    HttpStatus.BAD_REQUEST
+            );
+        }
+
+        return user;
+    }
+
+    private User getAdminUser(){
+        User user = getUser();
+
+        if(!user.isAdmin()){
+            throw new CustomException(
+                    "app.exception.user.invalid", HttpStatus.BAD_REQUEST);
+        }
+        return user;
+    }
+
+    private User getNonAdminUser(){
+        User user = getUser();
+
+        if(user.isAdmin()){
+            throw new CustomException(
+                    "app.exception.user.invalid", HttpStatus.BAD_REQUEST);
+        }
+        return user;
     }
 }
