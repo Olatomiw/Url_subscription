@@ -37,12 +37,4 @@ public class LinkClick extends BaseEntity {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "country_fk")
     private Country country;
-
-    public String getCountryCode() {
-        return country == null ? null : country.getCode();
-    }
-
-    public Long getShortLinkId() {
-        return shortLink == null ? null : shortLink.getId();
-    }
 }

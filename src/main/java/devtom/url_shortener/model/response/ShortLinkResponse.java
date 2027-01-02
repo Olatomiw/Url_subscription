@@ -9,5 +9,5 @@ public class ShortLinkResponse extends BaseResponse {
 
     private String originalUrl;
     private String shortCode;
-    private Long ownerId;
+    private UserResponse owner;
 }

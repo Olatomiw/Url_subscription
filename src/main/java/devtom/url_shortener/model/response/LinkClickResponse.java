@@ -7,7 +7,7 @@ import lombok.Setter;
 @Setter
 public class LinkClickResponse extends BaseResponse {
 
-    private Long shortLinkId;
+    private ShortLinkResponse shortLink;
     private String referrer;
     private String ipAddress;
     private String userAgent;

@@ -1,7 +1,10 @@
 package devtom.url_shortener.persistence.entity;
 
+import devtom.url_shortener.model.enums.PlanCode;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.Table;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -9,8 +12,6 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
-
-import java.math.BigDecimal;
 
 @Entity
 @Table(name = "plans")
@@ -21,14 +22,14 @@ import java.math.BigDecimal;
 @SuperBuilder
 public class Plan extends BaseEntity {
 
+    @Enumerated(EnumType.STRING)
+    @Column(name = "code", nullable = false, unique = true, length = 20)
+    private PlanCode code;
+
     @Column(name = "name", nullable = false, unique = true, length = 100)
     private String name;
 
-    @Column(name = "price", nullable = false, precision = 12, scale = 2)
+    @Column(name = "active", nullable = false)
     @Builder.Default
-    private BigDecimal price = BigDecimal.ZERO;
-
-    @Column(name = "is_free", nullable = false)
-    @Builder.Default
-    private boolean free = false;
+    private boolean active = true;
 }
